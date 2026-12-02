@@ -1,0 +1,17 @@
+{
+  "name": "express-routing-checkpoint",
+  "version": "1.0.0",
+  "description": "Express routing checkpoint with three pages and a working-hours middleware.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "keywords": ["express", "routing", "middleware", "checkpoint"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
